@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title>Benkowski Z9_html</title>
+</head>
+<body style="font-family: Arial;">
+
+<ol>
+    <li>
+        <h1>Składnia teoretyczna</h1>
+        <table border="1" width="80%">
+            <tr>
+                <td>
+<pre>
+&lt;head&gt;
+    (...)
+    &lt;link rel="Stylesheet" type="text/css" href="style.css" /&gt;
+    (...)
+&lt;/head&gt;
+</pre>
+                </td>
+            </tr>
+        </table>
+    </li>
+
+    <li>
+        <h1>Gdzie wstawiany jest styl zewnętrzny, jaki znacznik jest za to odpowiedzialny oraz ile razy może on występować w dokumencie, jako podłączenie stylu CSS?</h1>
+        <p>
+            Wystarczy wpisać w treści nagłówkowej każdego z dokumentów (pomiędzy znacznikami <b>&lt;head&gt;</b> a <b>&lt;/head&gt;</b>) znacznik <b>&lt;link&gt;</b> (znacznik LINK może znajdować się tylko i wyłącznie w nagłówku dokumentu – sekcja head). Można dołączyć dowolną liczbę zewnętrznych arkuszy stylów – każdy jako osobny element &lt;link rel="Stylesheet" /&gt;.
+        </p>
+    </li>
+
+    <li>
+        <h1>Jaka jest najprostsza forma wstawiania stylu zewnętrznego?</h1>
+        <table border="1" width="80%">
+            <tr>
+                <td>
+<pre>
+&lt;link rel="Stylesheet" type="text/css" href="style.css" /&gt;
+</pre>
+                </td>
+            </tr>
+        </table>
+    </li>
+
+    <li>
+        <h1>Ile arkuszy styli może być dołączanych do jednego dokumentu HTML oraz jaka zasada musi być zachowana przy większej ilości dołączanych styli?</h1>
+        <p>
+            Można dołączyć dowolną liczbę zewnętrznych arkuszy stylów – każdy jako osobny element &lt;link rel="Stylesheet" /&gt;. Przy większej ilości dołączanych styli decyduje kolejność ich podłączenia – w przypadku konfliktów ważniejsze będą deklaracje z arkusza dołączonego później.
+        </p>
+    </li>
+
+    <li>
+        <h1>Co się dzieje w przypadku konfliktów? Przez konflikt rozumiemy, gdy te same style są definiowane w różnych arkuszach styli podłączone do tego samego arkusza.</h1>
+        <p>
+            W przypadku konfliktów, ważniejsze będą deklaracje z arkusza dołączonego później.
+        </p>
+    </li>
+
+    <li>
+        <h1>Jak są tworzone i edytowane pliki arkuszy z użyciem edytora tekstowego?</h1>
+        <p>
+            Zewnętrzny arkusz stylów jest zwykłym plikiem tekstowym. Do tworzenia i edytowania wystarczy zwykły edytor tekstowy.
+        </p>
+    </li>
+
+    <li>
+        <h1>Jak są tworzone i edytowane pliki arkuszy z użyciem specjalnego edytora CSS?</h1>
+        <p>
+            Można się posłużyć specjalnym edytorem CSS (np. TopStyle Lite, BalthisarCascade, Cascade DTP).
+        </p>
+    </li>
+
+    <li>
+        <h1>Jakie rozszerzenie posiada plik będący zewnętrznym arkuszem styli?</h1>
+        <p>
+            Należy jedynie pamiętać, że plik będący zewnętrznym arkuszem stylów musi mieć rozszerzenie <b>*.css</b>.
+        </p>
+    </li>
+
+    <li>
+        <h1>Jakie są zalety zewnętrznego arkusza styli (dwie – z użyciem wyliczenia)?</h1>
+        <ul>
+            <li>wszystkie nasze strony w obrębie całego serwisu mogą mieć pewne wspólne cechy,</li>
+            <li>jeśli w ostatniej chwili zdecydujemy się zmienić np. rodzaj czcionki na wszystkich stronach, możemy to zrobić, modyfikując jedynie zewnętrzny arkusz stylów, bez konieczności zmiany każdej strony osobno.</li>
+        </ul>
+    </li>
+
+    <li>
+        <h1>Uwagi na temat pisania w CSS.</h1>
+        <p>
+            <b>Uwaga 1:</b> Język CSS dopuszcza stosowanie zarówno dużych, jak i małych liter. Poprawnymi nazwami atrybutu są background, backGROUND oraz BACKground.<br>
+            <b>Uwaga 2:</b> Wstawienie białych znaków (spacje, tabulacje, znaki nowej linii) w arkuszu CSS nie ma wpływu na jego działanie.<br>
+            <b>Uwaga 3:</b> Dlatego możesz ułożyć wpisywane reguły CSS w taki sposób, aby były bardziej czytelne.<br>
+            <b>Uwaga 4:</b> Komentarze w arkuszu stylów pisze się używając znaków: /* (otworzenie komentarza) oraz */ (zamknięcie komentarza), np.: /*to jest komentarz*/. Wszystko pomiędzy tymi znakami jest ignorowane przez przeglądarkę.<br>
+            <b>Uwaga 5:</b> Część poleceń stylów CSS nie są interpretowane przez niektóre przeglądarki internetowe lub jest obsługiwana odmiennie. Dlatego zawsze należy sprawdzać efekty w praktyce - jeśli to możliwe, to najlepiej w kilku najbardziej popularnych przeglądarkach: Microsoft Internet Explorer, Netscape/Mozilla/Firefox (czyli przeglądarki oparte na silniku Gecko), Opera.
+        </p>
+    </li>
+</ol>
+
+</body>
+</html>
+<!-- Benkowski Z9_html -->
